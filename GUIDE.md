@@ -163,12 +163,8 @@ Khi checker hết lỗi, commit và push báo cáo, Bảng A và phiếu tự ki
 
 | Triệu chứng | Cách xử lý |
 |---|---|
-| `Chưa điền student trong configs/lab.ini` | Điền mã số và tên đăng nhập CVAT vào `configs/lab.ini` |
 | `Không thấy sequence_XX/lidar/*.bin` | `data` trong `configs/lab.ini` phải trỏ vào thư mục chứa trực tiếp `sequence_01 … sequence_05` |
-| `Thiếu cvat-sdk` / `Thiếu Pillow` | Chưa kích hoạt `.venv`, hoặc chưa `python -m pip install -r requirements.txt` |
-| `Không nối được CVAT` | Mở `http://localhost:8080` bằng trình duyệt trước; chạy `docker compose up -d` trong thư mục `cvat` **của CVAT** (cạnh repo, không phải thư mục `cvat/` trong repo) |
 | `Đã có task D13-…` | Mở task cũ theo đường dẫn lệnh in ra. Không thêm `--replace` nếu đã vẽ gì |
-| `Bảng A trống`, thiếu cuboid, hoặc `CẢNH BÁO … dạng Track` | Chưa Save, hoặc lỡ vẽ bằng Track. Save; cuboid Track thì xoá, vẽ lại bằng Shape; chạy lại `report` |
 | Mũi tên ngược đầu xe | Chọn cuboid, ở khung Top kéo nút xoay nửa vòng (180°), kiểm lại với ảnh camera |
 | Đáy lơ lửng hoặc chìm | Mới chỉnh ở Top: chỉnh thêm ở Side và Front, xem `z_bottom` |
 | `length` và `width` đổi chỗ ở **mọi** xe dù mũi tên dọc thân xe | Lỗi công cụ, báo coach, không vẽ lại |
